@@ -1,0 +1,54 @@
+body{
+    background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    font-family: Arial, sans-serif;
+    color:white;
+}
+
+.sidebar{
+    position:fixed;
+    left:0;
+    top:0;
+    width:220px;
+    height:100%;
+    background:rgba(0,0,0,0.6);
+    padding:20px;
+}
+
+.sidebar a{
+    display:block;
+    color:white;
+    padding:12px;
+    text-decoration:none;
+    margin-bottom:10px;
+    border-radius:8px;
+}
+
+.sidebar a:hover{
+    background:#00e5ff;
+    color:black;
+}
+
+.content{
+    margin-left:240px;
+    padding:40px;
+}
+
+.card3d{
+    background:rgba(255,255,255,0.1);
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 20px 40px rgba(0,0,0,0.6);
+    transition:0.3s;
+}
+
+.card3d:hover{
+    transform:scale(1.05);
+}
+
+.btn3d{
+    background:#00e5ff;
+    padding:10px 20px;
+    border:none;
+    border-radius:25px;
+    font-weight:bold;
+}

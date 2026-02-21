@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Clients</title>
+<link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<h2>Clients</h2>
+
+<a href="/add-client">Add Client</a>
+
+<table border="1">
+<tr>
+<th>Name</th>
+<th>Company</th>
+<th>Phone</th>
+<th>Action</th>
+</tr>
+
+{% for c in clients %}
+<tr>
+<td>{{c.name}}</td>
+<td>{{c.company}}</td>
+<td>{{c.phone}}</td>
+<td>
+<a href="/edit-client/{{c.id}}">Edit</a> |
+<a href="/delete-client/{{c.id}}">Delete</a>
+</td>
+</tr>
+{% endfor %}
+
+</table>
+
+</body>
+</html>

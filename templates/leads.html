@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Leads</title>
+<link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<h2>Leads</h2>
+
+<a href="/add-lead">Add Lead</a>
+
+<table border="1">
+<tr>
+<th>Name</th>
+<th>Phone</th>
+<th>Email</th>
+<th>Status</th>
+<th>Action</th>
+</tr>
+
+{% for l in leads %}
+<tr>
+<td>{{l.name}}</td>
+<td>{{l.phone}}</td>
+<td>{{l.email}}</td>
+<td>{{l.status}}</td>
+<td>
+<a href="/edit-lead/{{l.id}}">Edit</a> |
+<a href="/delete-lead/{{l.id}}">Delete</a>
+</td>
+</tr>
+{% endfor %}
+
+</table>
+
+</body>
+</html>

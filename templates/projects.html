@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Projects</title>
+<link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<h2>Projects</h2>
+
+<a href="/add-project">Add Project</a>
+
+<table border="1">
+<tr>
+<th>Title</th>
+<th>Client</th>
+<th>Price</th>
+<th>Status</th>
+<th>Action</th>
+</tr>
+
+{% for p in projects %}
+<tr>
+<td>{{p.title}}</td>
+<td>{{p.client}}</td>
+<td>{{p.price}}</td>
+<td>{{p.status}}</td>
+<td>
+<a href="/edit-project/{{p.id}}">Edit</a> |
+<a href="/delete-project/{{p.id}}">Delete</a> |
+<a href="/invoice/{{p.id}}">Invoice</a>
+</td>
+</tr>
+{% endfor %}
+
+</table>
+
+</body>
+</html>
